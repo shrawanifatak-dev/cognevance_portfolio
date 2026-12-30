@@ -123,3 +123,37 @@ https://www.linkedin.com/in/shrawani-fatak-a2553b2b0
 Developed as part of a Full Stack Web Development task.
 
 Copyright 2026 Shrawani Premchand Fatak.
+## Project Workflow
+
+1. User opens the responsive portfolio website.
+2. User enters details in the contact form.
+3. React sends a POST request to the Express API.
+4. The backend validates the submitted data.
+5. Mongoose stores the contact message in MongoDB Atlas.
+6. The backend returns a success response.
+7. The frontend displays a confirmation message.
+
+## Project Architecture
+
+React Frontend → Express REST API → MongoDB Atlas
+
+## Project Documentation
+
+The detailed project report includes system architecture,
+project workflow, implementation, database integration,
+testing results, challenges and learning outcomes.
+
+- [View Project Report (PDF)](./documentation/Project_Report.pdf)
+- [View Project Screenshots](./screenshots/)
+## Testing
+
+- Desktop and mobile responsive testing
+- Contact form validation
+- REST API testing
+- MongoDB data storage verification
+- Browser DevTools testing
+
+## Deployment Status
+
+Core functionality successfully tested locally.
+Online deployment is pending.

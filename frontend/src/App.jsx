@@ -136,7 +136,7 @@ const handleSubmit = async (e) => {
           <div className="education-card">
             <h3>BBA (Computer Applications)</h3>
             <p>Savitribai Phule Pune University</p>
-            <span>2025 | CGPA: 7.91/10</span>
+            <span>2025 | 70.39%</span>
           </div>
 
           <div className="education-card">
@@ -180,7 +180,7 @@ const handleSubmit = async (e) => {
             A personal portfolio website developed using
             React, Vite and CSS with responsive design.
           </p>
-          <p>Currently in development.</p>
+          <p>A responsive full stack personal portfolio developed using React, Vite, CSS, Node.js, Express.js and MongoDB, featuring a functional contact form and database integration.</p>
         </div>
       </section>
 
@@ -229,14 +229,17 @@ const handleSubmit = async (e) => {
       type="text"
       name="name"
       placeholder="Your Name"
+      autoComplete="name"
       aria-label="Your Name"
       required
     />
 
     <input
+
       type="email"
       name="email"
       placeholder="Your Email"
+      autoComplete="email"
       aria-label="Your Email"
       required
     />
